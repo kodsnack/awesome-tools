@@ -69,4 +69,5 @@ Tools related to Advent of code
 ## other
 
 - [FAQ about displaying stuff in a terminal](https://twitter.com/thingskatedid/status/1316074032379248640) - thingskatedid twitter thread with recomendations
+- [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
 
